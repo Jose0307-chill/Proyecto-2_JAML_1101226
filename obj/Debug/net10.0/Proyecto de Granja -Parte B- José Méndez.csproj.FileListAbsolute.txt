@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\bin\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.exe
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\bin\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.deps.json
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\bin\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.runtimeconfig.json
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\bin\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.dll
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\bin\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.pdb
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.dll
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\refint\Proyecto de Granja -Parte B- José Méndez.dll
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.pdb
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\Proyecto de Granja -Parte B- José Méndez.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\GitHub\Proyecto de Granja -Parte B- José Méndez\obj\Debug\net10.0\ref\Proyecto de Granja -Parte B- José Méndez.dll
